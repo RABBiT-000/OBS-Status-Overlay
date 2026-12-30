@@ -1,4 +1,4 @@
-# Status Overlay for OBS (windows only).
+# OBS Status Overlay (windows only).
 
 +Present version consists of following notifications :
 - Stream Started/Stopped
